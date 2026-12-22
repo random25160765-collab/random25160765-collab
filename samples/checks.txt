@@ -1,0 +1,56 @@
+test_syntax: 466 passed, 0 failed
+test_constexpr: 120 passed, 0 failed
+test_regression: 29 passed, 0 failed
+test_fixtures: 148 passed, 0 failed
+test_explainer: 784 passed, 0 failed
+test_memory_model: 52 passed, 0 failed
+test_typecheck: 30 passed, 0 failed
+test_requirements: 6839 passed, 0 failed
+test_inst_integer_arithmetic: 265 passed, 0 failed
+test_inst_extended_precision: 63 passed, 0 failed
+test_inst_floating_point: 207 passed, 0 failed
+test_inst_half_precision: 99 passed, 0 failed
+test_inst_mixed_precision: 65 passed, 0 failed
+test_inst_alternate_floating_point: 63 passed, 0 failed
+test_inst_comparison_and_selection: 113 passed, 0 failed
+test_inst_half_precision_comparison: 57 passed, 0 failed
+test_inst_logic_and_shift: 157 passed, 0 failed
+test_inst_data_movement_and_conversion: 511 passed, 0 failed
+test_inst_asynchronous_copy: 280 passed, 0 failed
+test_inst_tensormap_sparsity: 99 passed, 0 failed
+test_inst_fabric: 140 passed, 0 failed
+test_inst_texture: 161 passed, 0 failed
+test_inst_surface: 83 passed, 0 failed
+test_inst_control_flow: 77 passed, 0 failed
+test_inst_parallel_synchronization: 363 passed, 0 failed
+test_inst_mbarrier: 142 passed, 0 failed
+test_inst_warp_level_matrix: 79 passed, 0 failed
+test_inst_asynchronous_warpgroup_level_matrix: 39 passed, 0 failed
+test_inst_tcgen05: 106 passed, 0 failed
+test_inst_stack_manipulation: 32 passed, 0 failed
+test_inst_misc: 48 passed, 0 failed
+test_directives: 146 passed, 0 failed
+test_pragma: 53 passed, 0 failed
+test_sreg: 188 passed, 0 failed
+ptxas accepted tests/fixtures/asynchronous_warpgroup_level_matrix.ptx
+ptxas accepted tests/fixtures/control_flow.ptx
+ptxas accepted tests/fixtures/directives.ptx
+ptxas accepted tests/fixtures/mbarrier.ptx
+ptxas accepted tests/fixtures/misc.ptx
+ptxas accepted tests/fixtures/parallel_synchronization.ptx
+ptxas accepted tests/fixtures/pragma.ptx
+ptxas accepted tests/fixtures/section4.ptx
+ptxas accepted tests/fixtures/section5.ptx
+ptxas accepted tests/fixtures/section6.ptx
+ptxas accepted tests/fixtures/section7.ptx
+ptxas accepted tests/fixtures/section8.ptx
+ptxas accepted tests/fixtures/section9.ptx
+ptxas accepted tests/fixtures/sreg.ptx
+ptxas accepted tests/fixtures/stack_manipulation.ptx
+ptxas accepted tests/fixtures/surface.ptx
+ptxas accepted tests/fixtures/tcgen05.ptx
+ptxas accepted tests/fixtures/tensor_copy.ptx
+ptxas accepted tests/fixtures/tensormap_fenceproxy.ptx
+ptxas accepted tests/fixtures/texture.ptx
+ptxas accepted tests/fixtures/texture_indirect.ptx
+ptxas accepted tests/fixtures/warp_level_matrix.ptx
