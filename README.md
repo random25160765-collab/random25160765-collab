@@ -1,8 +1,8 @@
 # Hi, I'm rd
 
-I build C++ and Python tools for GPU development. I like taking a compiler diagnostic, reducing it to a small input, and turning that input into a regression test.
+I build GPU developer tools, literate programming tools and a personal AI workspace. My favorite debugging task starts with a compiler diagnostic and ends with a small, repeatable regression test.
 
-### What changes when you flip one line of PTX?
+### A debugging example · What changes when you switch GPU targets?
 
 ```ptx
 cp.async.ca.shared.global [%r1], [%rd1], 16;
@@ -17,10 +17,15 @@ This instruction copies 16 bytes from global memory to shared memory. I tried th
 
 [Run the comparison](https://github.com/random25160765-collab/random25160765-collab/tree/main/samples) · [Read the C++ target checks](https://github.com/random25160765-collab/ptx-explainer/blob/19a61089d4a9e7db0e41c4f969b5ecd07235ee99/src/inst/requirements.cpp)
 
-### Selected work
+### GPU tooling and simulation
 
 - **[PTX Explainer](https://github.com/random25160765-collab/ptx-explainer)** — A C++20 front end and CLI. It maps instruction forms, operands and architecture requirements to references in the PTX ISA. The JSON output lets other tools inspect those decisions.
 - **[Little GPU CModel](https://github.com/random25160765-collab/little-gpu-cmodel)** — An early RISC-V SIMT model in C. I'm exploring how to represent warps, divergence and memory behavior. The repository documents incomplete subsystems.
-- **[Engineering postmortem · 中文](https://random25160765-collab.github.io/posts/qemu-camp/cxl_blog_rd/)** — Where a SASS lifting project ran into trouble, and what I learned about testing the assumptions behind a simulator.
+- **[SASS Lifter](https://github.com/random25160765-collab/sass-toolkit)** · Discontinued — A Rust experiment in translating SASS to PTX, with per-opcode rules. I wrote a [postmortem in Chinese](https://random25160765-collab.github.io/posts/qemu-camp/cxl_blog_rd/) about where the approach broke down.
+
+### Tools I use to write and study
+
+- **[neoweb](https://github.com/random25160765-collab/neoweb)** — A literate programming tool that builds its own source and documentation from the same book. Start with the [book layout](https://github.com/random25160765-collab/neoweb/blob/main/book/skeleton.nw) or the [bootstrap code](https://github.com/random25160765-collab/neoweb/blob/main/bootstrap.py).
+- **[QFStudio](https://github.com/random25160765-collab/QFStudio)** — My local-first personal AI workspace for notes, study materials and practice questions. It grew out of my daily workflow. Explore the [agent loop](https://github.com/random25160765-collab/QFStudio/blob/main/backend/modules/chat/agent_loop.py), [Obsidian extensions](https://github.com/random25160765-collab/QFStudio/tree/main/extensions) and [web, desktop and mobile apps](https://github.com/random25160765-collab/QFStudio/tree/main/apps).
 
 I’m interested in focused work on C++ developer tools, parsers, test harnesses and reproducible bug reports. I write in English and Chinese.
